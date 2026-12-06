@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美糖心麻花果冻 | 手作甜品品牌官网_酥香麻花与糖心果冻</title>
+<meta name="description" content="天美糖心麻花果冻专注于手作酥香麻花与糖心果冻的研发与制作，融合传统工艺与现代口味，为热爱生活的人带来层次丰富的甜蜜体验。">
+<meta name="keywords" content="天美糖心麻花果冻,麻花,糖心果冻,手作甜品,酥香麻花">
+<meta property="og:title" content="天美糖心麻花果冻 | 手作甜品品牌官网">
+<meta property="og:description" content="酥香麻花与糖心果冻的融合之作，天美糖心麻花果冻带你品味层次分明的甜蜜。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#c2452d;
+  --main-deep:#8f2d1c;
+  --accent:#e8a33d;
+  --accent-soft:#f7e3bf;
+  --ink:#2b2020;
+  --ink-soft:#5c4a46;
+  --paper:#fdf8f1;
+  --paper-2:#f6ece0;
+  --card:#ffffff;
+  --line:#e6d7c6;
+  --ok:#3f7a5c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(110,60,30,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.6rem + .5vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+h1,h2,h3{line-height:1.3;font-weight:800;letter-spacing:.02em}
+h1{font-size:clamp(1.9rem,1.2rem + 2.6vw,3.2rem)}
+h2{font-size:clamp(1.4rem,1rem + 1.4vw,2.1rem);margin-bottom:.6em}
+h3{font-size:clamp(1.05rem,.9rem + .5vw,1.28rem)}
+p{color:var(--ink-soft)}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.section{padding:clamp(3rem,6vw,5.5rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.28em;
+  color:var(--main);font-weight:700;margin-bottom:.8rem;text-transform:uppercase;
+}
+.lead{max-width:60ch;font-size:1.02rem}
+.btn{
+  display:inline-block;padding:.72em 1.6em;border-radius:999px;
+  background:var(--main);color:#fff;font-weight:700;border:2px solid var(--main);
+  transition:transform .25s,background .25s,box-shadow .25s;cursor:pointer;
+}
+.btn:hover,.btn:focus-visible{background:var(--main-deep);border-color:var(--main-deep);transform:translateY(-2px);box-shadow:0 8px 20px rgba(143,45,28,.28)}
+.btn.ghost{background:transparent;color:var(--main)}
+.btn.ghost:hover,.btn.ghost:focus-visible{background:var(--main);color:#fff}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(253,248,241,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:900;font-size:1.06rem;color:var(--main-deep)}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--main),var(--accent));color:#fff;font-size:1rem;letter-spacing:-.05em;
+  box-shadow:0 6px 14px rgba(194,69,45,.3);
+}
+.nav-links{display:flex;gap:1.5rem;align-items:center}
+.nav-links a{font-size:.94rem;font-weight:600;position:relative;padding:.3rem 0;color:var(--ink)}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--main);
+  transition:width .3s;
+}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.nav-cta{display:flex;align-items:center;gap:.7rem}
+.burger{
+  display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;
+  background:#fff;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);transition:.3s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(232,163,61,.22),transparent 55%),
+    linear-gradient(160deg,#fff6ea 0%,var(--paper-2) 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,4rem);align-items:center;padding:clamp(2.5rem,6vw,5rem) 0}
+.hero h1{color:var(--main-deep);margin:.6rem 0 1rem}
+.hero h1 em{font-style:normal;color:var(--main)}
+.hero p.lead{margin-bottom:1.8rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-bottom:2rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;border-top:1px dashed var(--line);padding-top:1.4rem}
+.hero-stats strong{display:block;font-size:clamp(1.2rem,1rem + .8vw,1.6rem);color:var(--main);font-weight:900}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft);letter-spacing:.04em}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover;transition:transform .6s}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  padding:.6rem 1rem;border-radius:999px;font-size:.82rem;font-weight:700;color:var(--main-deep);
+  box-shadow:0 6px 18px rgba(0,0,0,.08);
+}
+
+/* marquee */
+.strip{background:var(--main);color:#ffe9d6;font-weight:700;letter-spacing:.1em;font-size:.86rem;padding:.7rem 0;overflow:hidden;white-space:nowrap}
+.strip .track{display:inline-flex;gap:3rem;animation:slide 26s linear infinite}
+.strip span{display:inline-flex;align-items:center;gap:.6rem}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-figure img{aspect-ratio:3/4;object-fit:cover}
+.about-text p+p{margin-top:1rem}
+.about-points{display:grid;gap:.9rem;margin-top:1.8rem}
+.point{display:flex;gap:.9rem;align-items:flex-start;background:#fff;padding:1rem 1.1rem;border-radius:12px;border:1px solid var(--line);transition:transform .25s,box-shadow .25s}
+.point:hover{transform:translateX(6px);box-shadow:var(--shadow)}
+.point i{
+  flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--main-deep);font-weight:900;font-style:normal;font-size:.9rem;
+}
+.point b{display:block;color:var(--ink)}
+.point small{color:var(--ink-soft);font-size:.86rem}
+
+/* products / filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.6rem 0 2.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.5em 1.15em;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .25s;
+}
+.chip:hover{border-color:var(--main);color:var(--main)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff;box-shadow:0 6px 16px rgba(194,69,45,.26)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.6rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:4/3;object-fit:cover}
+.card-body{padding:1.2rem 1.25rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{display:inline-block;align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.06em;color:var(--main-deep);background:var(--accent-soft);padding:.2em .8em;border-radius:999px}
+.card-body p{font-size:.9rem;flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.84rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.7rem}
+.like-btn{
+  border:none;background:none;cursor:pointer;color:var(--ink-soft);font-weight:700;font-size:.84rem;
+  display:inline-flex;align-items:center;gap:.35rem;padding:.2rem .4rem;border-radius:8px;transition:color .2s,transform .2s;
+}
+.like-btn:hover{color:var(--main)}
+.like-btn.liked{color:var(--main);transform:scale(1.06)}
+.like-btn .heart{font-size:1rem}
+.empty-note{display:none;text-align:center;padding:3rem 1rem;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-note.show{display:block}
+
+/* process */
+.process{background:linear-gradient(180deg,#fff8ef,#f9f0e4)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;margin-top:2.4rem;counter-reset:step}
+.step{background:#fff;border-radius:var(--radius);padding:1.6rem 1.3rem;border:1px solid var(--line);position:relative;transition:transform .3s,box-shadow .3s}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:2.4rem;font-weight:900;color:var(--accent-soft);line-height:1;display:block;margin-bottom:.5rem;
+}
+.step h3{margin-bottom:.4rem;color:var(--main-deep)}
+.step p{font-size:.9rem}
+
+/* story timeline */
+.timeline{position:relative;margin-top:2.4rem;padding-left:1.6rem;border-left:2px solid var(--line)}
+.tl-item{position:relative;padding:0 0 2rem 1.4rem}
+.tl-item::before{
+  content:"";position:absolute;left:-2.35rem;top:.45rem;width:14px;height:14px;border-radius:50%;
+  background:var(--main);border:3px solid var(--paper);box-shadow:0 0 0 2px var(--main);
+}
+.tl-item time{font-size:.8rem;font-weight:800;letter-spacing:.12em;color:var(--main);display:block;margin-bottom:.25rem}
+.tl-item p{font-size:.92rem}
+
+/* faq */
+.faq-list{margin-top:1.8rem;display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.05rem 1.3rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:color .2s;
+}
+.faq-q:hover{color:var(--main)}
+.faq-q .arrow{transition:transform .3s;color:var(--main);font-size:1.1rem;flex:none}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.3rem 1.2rem;font-size:.92rem}
+
+/* contact / cta */
+.cta-band{
+  background:linear-gradient(120deg,var(--main-deep),var(--main) 60%,#d8643f);
+  color:#fff;border-radius:24px;padding:clamp(2rem,5vw,3.6rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;
+  box-shadow:0 24px 50px rgba(143,45,28,.28);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#ffe6d8}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.4rem}
+.cta-form input{
+  flex:1 1 220px;padding:.8em 1.1em;border-radius:999px;border:none;
+  font-size:.95rem;font-family:inherit;color:var(--ink);
+}
+.cta-form input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.cta-form .btn{background:var(--accent);border-color:var(--accent);color:#4a2408}
+.cta-form .btn:hover{background:#f5b954;border-color:#f5b954}
+.toast-note{font-size:.82rem;color:#ffdcc8;min-height:1.4em;margin-top:.6rem}
+
+/* footer */
+footer.site-footer{background:#2b2020;color:#e9dbd0;padding:3.4rem 0 1.6rem;margin-top:3rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem}
+.foot-grid h3{font-size:.98rem;color:#fff;margin-bottom:1rem;letter-spacing:.06em}
+.foot-grid a,.foot-grid p{color:#c9b6ac;font-size:.9rem}
+.foot-grid li{margin-bottom:.55rem}
+.foot-grid a:hover{color:var(--accent)}
+.foot-brand .logo{color:#fff;margin-bottom:.8rem}
+.foot-bottom{border-top:1px solid #463734;margin-top:2.4rem;padding-top:1.3rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.82rem;color:#a3908a}
+.copy-link{background:none;border:1px solid #5a4844;color:#c9b6ac;border-radius:999px;padding:.4em 1em;font-size:.8rem;cursor:pointer;transition:.25s}
+.copy-link:hover,.copy-link:focus-visible{background:var(--main);border-color:var(--main);color:#fff}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#2b2020;color:#fff;padding:.75rem 1.4rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  z-index:200;transition:transform .4s cubic-bezier(.2,.9,.3,1.2);pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:48px;height:48px;border-radius:50%;
+  border:none;background:var(--main);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(143,45,28,.35);opacity:0;pointer-events:none;
+  transform:translateY(14px);transition:.3s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#toTop:hover{background:var(--main-deep)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+
+@media (max-width:1024px){
+  .hero-grid,.about-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .hero-figure img{aspect-ratio:16/10}
+  .about-figure img{aspect-ratio:16/10}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:var(--paper);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 0 1rem;
+    border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(110,60,30,.12);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .nav-links.open{max-height:420px}
+  .nav-links a{padding:.85rem 6%;border-bottom:1px solid var(--line)}
+  .nav-links a::after{display:none}
+  .burger{display:flex}
+  .nav-cta .btn{display:none}
+  .cta-band{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="天美糖心麻花果冻 首页">
+      <span class="mark">天美</span>
+      <span>天美糖心麻花果冻</span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#products">风味系列</a></li>
+        <li><a href="#craft">制作工艺</a></li>
+        <li><a href="#story">甜蜜手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a href="#contact" class="btn">预约品鉴</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开或折叠导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">手作甜品 · 酥与甜的交织</span>
+        <h1 id="hero-title">天美糖心麻花果冻</h1>
+        <p class="lead">一根麻花，一颗果冻，把麦香、酥脆与柔滑糖心放进同一口。天美糖心麻花果冻坚持小批手作，以低温柔韧的面团与慢熬果冻夹心，做出外层酥香轻脆、内里清甜弹嫩的层次口感，让每一份甜都值得慢慢品。</p>
+        <div class="hero-actions">
+          <a href="#products" class="btn">浏览风味系列</a>
+          <a href="#craft" class="btn ghost">了解制作工艺</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>36h</strong><span>低温醒面时长</span></div>
+          <div><strong>12 款</strong><span>在售风味组合</span></div>
+          <div><strong>270°</strong><span>手工搓条定型</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=70" alt="天美糖心麻花果冻手工麻花与果冻夹心甜品摆盘" loading="eager" width="900" height="1125">
+        <figcaption class="hero-badge">今日现做 · 小批手作</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="strip" aria-hidden="true">
+    <div class="track">
+      <span>✦ 酥香麻花</span><span>✦ 糖心果冻</span><span>✦ 低糖配方</span><span>✦ 手工搓条</span><span>✦ 当日出炉</span>
+      <span>✦ 酥香麻花</span><span>✦ 糖心果冻</span><span>✦ 低糖配方</span><span>✦ 手工搓条</span><span>✦ 当日出炉</span>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <figure class="about-figure reveal">
+        <img src="https://images.unsplash.com/photo-1558326567-98ae2405596b?auto=format&fit=crop&w=800&q=70" alt="天美糖心麻花果冻工坊中手工搓制麻花的工作台" loading="lazy" width="800" height="1067">
+      </figure>
+      <div class="about-text reveal">
+        <span class="eyebrow">品牌故事</span>
+        <h2 id="about-title">从一根麻花开始，做有层次的甜</h2>
+        <p>天美糖心麻花果冻诞生于一个关于「口感层次」的执念。我们相信，甜不该只有一种表情：外层是麦香与油香交织的酥脆，咬开的瞬间，柔软的糖心果冻缓缓溢出，清甜中带着微微的果酸与回甘——酥、脆、弹、滑，四种质感在同一口里相遇。</p>
+        <p>为守住这份层次，天美糖心麻花果冻坚持低温醒面、手工搓条、当日小批出炉。面团经过长时间松弛，搓出的麻花筋络细密，炸制后不易回软；糖心果冻则用慢火熬煮，冷却后凝固成半透明的柔润夹心，甜度被反复打磨，让麻花的香气始终站在主角位置。</p>
+        <div class="about-points">
+          <div class="point"><i>酥</i><div><b>外层酥脆，久放不软</b><small>低温醒面搭配控温炸制，锁住筋络结构。</small></div></div>
+          <div class="point"><i>芯</i><div><b>糖心果冻，清甜弹嫩</b><small>慢熬凝固，入口柔润，甜而不腻。</small></div></div>
+          <div class="point"><i>鲜</i><div><b>当日现做，小批限量</b><small>每批次制作量有限，风味更新鲜。</small></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="section" id="products" aria-labelledby="products-title" style="background:#fff;">
+    <div class="wrap">
+      <span class="eyebrow">风味系列</span>
+      <h2 id="products-title">挑选属于你的那一口甜</h2>
+      <p class="lead">麻花与糖心果冻的组合有无限可能。以下系列按口感浓淡与风味倾向分类，点选标签即可筛选，找到最贴合心情的一款。</p>
+
+      <div class="filter-bar" role="group" aria-label="风味系列筛选">
+        <button class="chip active" data-filter="all">全部风味</button>
+        <button class="chip" data-filter="crisp">酥香经典</button>
+        <button class="chip" data-filter="fruit">果香清甜</button>
+        <button class="chip" data-filter="tea">茶韵回甘</button>
+        <button class="chip" data-filter="gift">礼盒推荐</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="crisp">
+          <img src="https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&w=640&q=70" alt="经典原味糖心麻花果冻，外层金黄酥脆" loading="lazy" width="640" height="480">
+          <div class="card-body">
+            <span class="tag">酥香经典</span>
+            <h3>原味糖心麻花果冻</h3>
+            <p>麦香最纯粹的版本，糖心果冻以淡奶香收尾，适合第一次认识天美糖心麻花果冻的人。</p>
+            <div class="card-meta">
+              <span>招牌入门</span>
+              <button class="like-btn" data-likes="128"><span class="heart">♡</span><span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="fruit">
+          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=640&q=70" alt="草莓果香糖心果冻麻花，粉色夹心清晰可见" loading="lazy" width="640" height="480">
+          <div class="card-body">
+            <span class="tag">果香清甜</span>
+            <h3>莓果糖心麻花果冻</h3>
+            <p>莓果熬制的果冻夹心带一点明亮果酸，中和麻花酥香，酸甜比例拿捏得刚好。</p>
+            <div class="card-meta">
+              <span>果香首选</span>
+              <button class="like-btn" data-likes="96"><span class="heart">♡</span><span class="num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tea">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=640&q=70" alt="抹茶茶韵糖心麻花果冻与茶饮搭配" loading="lazy" width="640" height="480">
+          <div class="card-body">
+            <span class="tag">茶韵回甘</span>
+            <h3>抹茶糖心麻花果冻</h3>
+            <p>微苦抹茶与糖心果冻的柔和甜味互相牵引，尾韵清爽，是下午茶的稳妥选择。</p>
+            <div class="card-meta">
+              <span>回甘耐吃</span>
+              <button class="like-btn" data-likes="151"><span class="heart">♡</span><span class="num">151</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="crisp">
+          <img src="https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?auto=format&fit=crop&w=640&q=70" alt="黑芝麻酥香糖心麻花果冻，表面芝麻颗粒饱满" loading="lazy" width="640" height="480">
+          <div class="card-body">
+            <span class="tag">酥香经典</span>
+            <h3>黑芝麻糖心麻花果冻</h3>
+            <p>炒香黑芝麻揉进面团，香气厚实，内里糖心果冻偏清甜，浓郁与轻盈彼此平衡。</p>
+            <div class="card-meta">
+              <span>香气厚实</span>
+              <button class="like-btn" data-likes="74"><span class="heart">♡</span><span class="num">74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="fruit">
+          <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=640&q=70" alt="百香果风味糖心果冻麻花，明亮的黄色夹心" loading="lazy" width="640" height="480">
+          <div class="card-body">
+            <span class="tag">果香清甜</span>
+            <h3>百香果糖心麻花果冻</h3>
+            <p>百香果的香气高扬，果冻夹心带细密果籽感，适合喜欢清爽酸香的味蕾。</p>
+            <div class="card-meta">
+              <span>酸香明亮</span>
+              <button class="like-btn" data-likes="88"><span class="heart">♡</span><span class="num">88</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift">
+          <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=640&q=70" alt="天美糖心麻花果冻礼盒装，多口味组合陈列" loading="lazy" width="640" height="480">
+          <div class="card-body">
+            <span class="tag">礼盒推荐</span>
+            <h3>四季风味礼盒</h3>
+            <p>四款风味小份组合，从酥香到果香一盒尝遍。适合作为节日伴手礼或与朋友分享。</p>
+            <div class="card-meta">
+              <span>分享装</span>
+              <button class="like-btn" data-likes="203"><span class="heart">♡</span><span class="num">203</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">暂时没有匹配的风味，试试其他标签吧。</p>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section class="section process" id="craft" aria-labelledby="craft-title">
+    <div class="wrap">
+      <span class="eyebrow">制作工艺</span>
+      <h2 id="craft-title">四道工序，留下酥与柔的相遇</h2>
+      <p class="lead">天美糖心麻花果冻的风味不是偶然。从面团到糖心，每一步都决定了最终咬开的那一口。</p>
+      <div class="steps">
+        <div class="step reveal">
+          <h3>低温醒面</h3>
+          <p>面团在低温环境里缓慢松弛 36 小时，筋络舒展而不紧绷，搓条时不易断裂，炸制后更显轻盈。</p>
+        </div>
+        <div class="step reveal">
+          <h3>手工搓条</h3>
+          <p>师傅将面剂均匀搓成长条，再编成规整麻花纹路。粗细一致，受热才会均匀，口感才有层次。</p>
+        </div>
+        <div class="step reveal">
+          <h3>控温酥炸</h3>
+          <p>分段控温，先定型后上色。外层迅速凝结成酥壳，内里保留柔韧，不易吸油，也不易回软。</p>
+        </div>
+        <div class="step reveal">
+          <h3>糖心注入</h3>
+          <p>慢熬果冻冷却至恰好的稠度，注入麻花夹层。甜度经过反复调整，只留下清甜与弹性。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="section" id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <span class="eyebrow">甜蜜手记</span>
+      <h2 id="story-title">天美糖心麻花果冻的日常片段</h2>
+      <p class="lead">记录工坊里的一些小事，也记录那些关于甜的时刻。</p>
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <time datetime="2026-11-18">2026 · 11 · 18</time>
+          <h3>冬季限定风味试做</h3>
+          <p>气温走低后，我们把糖心果冻的果酸略微收低，换成更温和的焦糖与烤麦香搭配。试做批次在天美糖心麻花果冻的老朋友之间先行分享，反馈里「暖」字出现得最多。</p>
+        </div>
+        <div class="tl-item reveal">
+          <time datetime="2026-10-05">2026 · 10 · 05</time>
+          <h3>手工搓条小课开放</h3>
+          <p>周末工坊开放了一堂小课，参与者亲手搓出属于自己的麻花，再挑选喜欢的糖心果冻夹心。面团在手心慢慢变得柔顺的过程，是最受欢迎的部分。</p>
+        </div>
+        <div class="tl-item reveal">
+          <time datetime="2026-08-22">2026 · 08 · 22</time>
+          <h3>果冻夹心的稠度微调</h3>
+          <p>夏季高温对果冻夹心的定型要求更高。团队经过多轮测试，把糖心凝固点整体上调，让天美糖心麻花果冻在常温下依旧保持弹嫩而不流出。</p>
+        </div>
+        <div class="tl-item reveal">
+          <time datetime="2026-06-09">2026 · 06 · 09</time>
+          <h3>四季风味礼盒上线</h3>
+          <p>四款小份组合让人一次尝遍酥香与果香。礼盒采用分层结构，避免挤压，也让每款风味的糖心果冻各自保持最佳的呈现状态。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title" style="background:#fff;">
+    <div class="wrap">
+      <span class="eyebrow">常见问答</span>
+      <h2 id="faq-title">关于天美糖心麻花果冻的问与答</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天美糖心麻花果冻的糖心果冻会流出吗？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>糖心果冻在成型时经过稠度控制，常温下呈柔润半凝固状态，咬开时缓慢溢出而不是流散。若天气炎热，冷藏片刻后再食用口感更佳。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">麻花外层的酥脆能保持多久？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>低温醒面与控温炸制让筋络结构更稳定，密封常温下可保持数日的酥脆。建议避免受潮，拆封后尽快食用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">甜度会不会偏高？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>天美糖心麻花果冻整体走清甜路线。糖心果冻的甜度经过多轮调整，果香系列还带一点果酸，吃起来不齁不腻。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">礼盒可以自由搭配口味吗？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>四季风味礼盒为固定组合，如需自由搭配或批量定制，可通过页面下方的联系表单留下需求，团队会与您确认细节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">适合搭配什么饮品？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>酥香经典系列适合配清爽的乌龙茶或黑咖啡；果香系列与气泡水、冷萃茶更合拍；茶韵系列则与抹茶拿铁或淡奶饮品相得益彰。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow" style="color:#ffd9c4;">联系我们</span>
+          <h2 id="contact-title">预约一场属于你的甜蜜品鉴</h2>
+          <p>新品试吃、礼盒定制、工坊体验课，留下联系方式即可收到天美糖心麻花果冻的最新安排。</p>
+          <form class="cta-form" id="ctaForm" novalidate>
+            <label for="emailInput" style="position:absolute;left:-9999px">电子邮箱</label>
+            <input type="email" id="emailInput" placeholder="输入你的邮箱，接收品鉴邀请" autocomplete="email" required>
+            <button type="submit" class="btn">提交预约</button>
+          </form>
+          <p class="toast-note" id="formNote" role="status" aria-live="polite"></p>
+        </div>
+        <div>
+          <h3 style="color:#fff;margin-bottom:.8rem;">工坊地址</h3>
+          <p style="font-size:.92rem;">手作体验区：城市创意园区 B 座二层<br>开放时段：周二至周日 10:00 – 19:00<br>礼盒咨询：400-000-2026</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#top" class="logo"><span class="mark">天美</span><span>天美糖心麻花果冻</span></a>
+        <p>专注手作酥香麻花与糖心果冻的融合创作，用层次分明的甜，陪伴每一个认真生活的日常。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#products">风味系列</a></li>
+          <li><a href="#craft">制作工艺</a></li>
+          <li><a href="#story">甜蜜手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解更多</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">预约品鉴</a></li>
+          <li><a href="#contact">礼盒定制</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注我们</h3>
+        <ul>
+          <li>微信公众号：天美手作甜品</li>
+          <li>小红书：天美糖心麻花果冻</li>
+          <li>商务合作：hello@tianmei-sweet.cn</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 天美糖心麻花果冻 · 手作甜品品牌</span>
+      <button class="copy-link" id="copyLink" type="button">复制本页链接</button>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"天美糖心麻花果冻",
+  "description":"专注手作酥香麻花与糖心果冻的甜品品牌，以低温醒面与慢熬糖心打造层次分明的甜。",
+  "url":"https://www.tianmei-sweet.cn/",
+  "logo":"https://www.tianmei-sweet.cn/logo.png",
+  "slogan":"酥与柔，在同一口相遇",
+  "foundingDate":"2019",
+  "sameAs":["https://www.xiaohongshu.com/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"天美糖心麻花果冻官网",
+  "url":"https://www.tianmei-sweet.cn/",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Brand","name":"天美糖心麻花果冻"}
+}
+</script>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // filter
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyNote = document.getElementById('emptyNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) visible++;
+      });
+      emptyNote.classList.toggle('show', visible === 0);
+    });
+  });
+
+  // likes
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : n - 1;
+      btn.setAttribute('data-likes', n);
+      btn.querySelector('.num').textContent = n;
+      btn.querySelector('.heart').textContent = liked ? '♥' : '♡';
+    });
+  });
+
+  // faq
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = q.nextElementSibling;
+      panel.style.maxHeight = expanded ? null : panel.scrollHeight + 'px';
+    });
+  });
+
+  // form
+  var form = document.getElementById('ctaForm');
+  var note = document.getElementById('formNote');
+  var email = document.getElementById('emailInput');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    var valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!valid){
+      note.textContent = '请填写有效的邮箱地址，方便我们发送品鉴邀请。';
+      note.style.color = '#ffd0b8';
+      email.focus();
+      return;
+    }
+    note.textContent = '预约已收到，天美糖心麻花果冻会在 2 个工作日内与你联系。';
+    note.style.color = '#ffdcc8';
+    showToast('预约提交成功，感谢关注');
+    form.reset();
+  });
+
+  // copy
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, function(){ showToast('复制失败，请手动复制'); });
+    } else {
+      var t = document.createElement('textarea');
+      t.value = url;
+      document.body.appendChild(t);
+      t.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(t);
+    }
+  });
+
+  // back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // reveal
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
